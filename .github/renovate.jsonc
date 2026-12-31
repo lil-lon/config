@@ -1,6 +1,8 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "extends": ["config:recommended"],
+  "extends": ["config:recommended", "schedule:weekly"],
+  "timezone": "Asia/Tokyo",
+  "updateNotScheduled": false,
   "minimumReleaseAge": "7 days",
   "reviewers": ["lil-lon"],
   "packageRules": [
